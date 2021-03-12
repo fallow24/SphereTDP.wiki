@@ -11,7 +11,7 @@ Visualizing the resulting dataset can afterward be done using [3DTK](http://slam
 
 There are two noise models implemented: A range noise model and a pose noise model.
 Both models are defined by a mean and standard deviation. 
-The range noise value (n) represents a percentage of the true measured range (T) added or subtracted based on a sample from a normal distribution. I.e. R = T*(1 + n).
+The range noise value (n) represents a percentage of the true measured range (T) added or subtracted sample from a normal distribution. I.e. R = T*(1 + n).
 
 The pose noise model has its effect on the movement executed by the mover.
 Consider the roller, which in a noise-free scenario rolls around one axis and translates in only one axis as well.
@@ -39,3 +39,6 @@ The current program provides the following models for sensors, movers, and world
 
 
 
+# Remarks
+
+As always: If you ask for help, you shall be given (bin/dataset_sim --help)
