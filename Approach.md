@@ -1,4 +1,0 @@
-
-# Pose Estimation
-
-# Plane Registration
